@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Update Record</title>
+</head>
+<body>
+    <h2>Update Record</h2>
+    <form id="UpdateForm" method="POST">
+        ID: <input type="number" name="id" required>
+        Name: <input type="text" name="name" placeholder="Enter the new name" required>
+        <button type="submit">Update</button>
+    </form>
+    <script src="{{ url_for('static', filename='js/load.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/update.js') }}"></script>
+</body>
+</html>

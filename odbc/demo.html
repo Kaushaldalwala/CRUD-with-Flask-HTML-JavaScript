@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Table with Delete</title>
+    <style>
+        table, th, td { border: 1px solid black; border-collapse: collapse; padding: 8px; text-align: center; }
+        th { background-color: #f2f2f2; }
+        td.delete { cursor: pointer; color: red; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <h2>Records</h2>
+    <table id="dataTable">
+        <thead></thead>
+        <tbody></tbody>
+    </table>
+
+    <!-- Load JS separately -->
+    <script src="delete.js"></script>
+</body>
+</html>
